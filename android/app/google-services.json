@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "645022745523",
+    "project_id": "vibecheck-66667",
+    "storage_bucket": "vibecheck-66667.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:645022745523:android:38a0898cae4a33fadf81c6",
+        "android_client_info": {
+          "package_name": "com.social.social_chat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyLRdNZtr8pnEd-EzUBZqnXGYUbO-x-6A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
